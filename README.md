@@ -71,7 +71,7 @@ The analysis focuses on understanding the existing business activities, stakehol
 
 ## 4.1. Overall Quotation & Booking Process
 
-![AS-IS End-to-End Quotation and Booking Process](images/as-is/Air%20Freight%20Quotation%20and%20Booking%20Process%20%28AS-IS%29%20end-to-end.png)
+![AS-IS End-to-End Quotation and Booking Process](Air Freight Quotation and Booking Process (AS-IS) end-to-end.png)
 
 This diagram illustrates the overall workflow from the initial customer quotation request to booking completion.
 
@@ -88,7 +88,7 @@ Key activities include:
 
 ## 4.2. Pricing Assessment Process
 
-![AS-IS Pricing Assessment](images/as-is/Air%20Freight%20Quotation%20and%20Booking%20Process%20%28AS-IS%29%20pricing%20assessment.png)
+![AS-IS Pricing Assessment](Air Freight Quotation and Booking Process (AS-IS) pricing assessment.png)
 
 This diagram describes the quotation preparation activities performed by the Forwarder.
 
@@ -106,7 +106,7 @@ The process also illustrates interactions with external booking and airline serv
 
 ## 4.3. Booking Process
 
-![AS-IS Booking Process](images/as-is/Air%20Freight%20Quotation%20and%20Booking%20Process%20%28AS-IS%29%20Booking%20process.png)
+![AS-IS Booking Process](Air Freight Quotation and Booking Process (AS-IS) Booking process.png)
 
 This diagram focuses on the airline booking workflow and coordination between the Forwarder, Airline, e-Booking Aggregator, and Customer.
 
@@ -134,7 +134,7 @@ Routine activities are supported by the system, while exceptional cases are assi
 
 ## 5.1. End-to-End Quotation & Booking Process
 
-![TO-BE End-to-End Quotation and Booking Process](images/to-be/Air%20Freight%20Quotation%20and%20Booking%20Process%20%28TO-BE%29%20end-to-end.png)
+![TO-BE End-to-End Quotation and Booking Process](Air Freight Quotation and Booking Process (TO-BE) end-to-end.png)
 
 This diagram illustrates the proposed end-to-end workflow after process optimization.
 
@@ -156,7 +156,7 @@ The system also supports payment follow-up and customer notifications.
 
 ## 5.2. Pricing Assessment Process
 
-![TO-BE Pricing Assessment](images/to-be/Air%20Freight%20Quotation%20and%20Booking%20Process%20%28TO-BE%29%20pricing%20assessment.png)
+![TO-BE Pricing Assessment](Air Freight Quotation and Booking Process (TO-BE) pricing assessment.png)
 
 This diagram focuses on improving quotation preparation through system-supported pricing activities.
 
@@ -176,7 +176,7 @@ After approval, the system prepares the final quotation.
 
 ## 5.3. Handle Booking Request Process
 
-![TO-BE Handle Booking Request](images/to-be/Air%20Freight%20Quotation%20and%20Booking%20Process%20%28TO-BE%29%20handle%20booking%20request.png)
+![TO-BE Handle Booking Request](Air Freight Quotation and Booking Process (TO-BE) handle booking request.png)
 
 This diagram illustrates the improved airline booking workflow.
 
@@ -196,7 +196,7 @@ The proposed workflow aims to reduce repetitive manual coordination and improve 
 
 ## 5.4. Co-loader Booking Process
 
-![TO-BE Co-loader Booking](images/to-be/Air%20Freight%20Quotation%20and%20Booking%20Process%20%28TO-BE%29%20co-loader.png)
+![TO-BE Co-loader Booking](Air Freight Quotation and Booking Process (TO-BE) co-loader.png)
 
 This diagram describes the alternative booking process when direct airline booking is unavailable or unsuccessful.
 
@@ -215,7 +215,7 @@ This process provides an alternative booking solution while maintaining customer
 
 ## 5.5. Documentation & Payment Before Cut-off Time
 
-![TO-BE Documentation and Payment Before Cut-off Time](images/to-be/Air%20Freight%20Quotation%20and%20Booking%20Process%20%28TO-BE%29%20before%20cut-off%20time.png)
+![TO-BE Documentation and Payment Before Cut-off Time](Air Freight Quotation and Booking Process (TO-BE) before cut-off time.png)
 
 This diagram focuses on shipment documentation, operational preparation, and payment coordination before the shipment cut-off time.
 
