@@ -1,6 +1,7 @@
 # air-freight-quotation-booking-process-optimization
-Business Process Analysis and Optimization of Air Freight Quotation &amp; Booking using BPMN 2.0 (AS-IS/TO-BE).
+Business Process Analysis and Optimization of the Air Freight Quotation & Booking Process using BPMN 2.0 (AS-IS/TO-BE).
 # Air Freight Quotation & Booking Process Optimization
+Business Analyst Portfolio Project | Logistics – Freight Forwarding | BPMN 2.0 | Bizagi Modeler
 
 ## 1. Project Overview
 
